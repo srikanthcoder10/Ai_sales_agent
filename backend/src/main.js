@@ -34,7 +34,7 @@ app.get('/test-db', async (req, res) => {
 // Test route — confirms our backend can trigger a call via OmniDimension
 app.post('/trigger-call', async (req, res) => {
   try {
-    const result = await dispatchCall('+917569559324'); // your test number
+    const result = await dispatchCall('+918688664337'); // your test number
     res.json({ success: true, result });
   } catch (err) {
     res.status(500).json({ success: false, error: err.message });
